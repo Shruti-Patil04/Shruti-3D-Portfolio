@@ -18,6 +18,23 @@
   transform: translateX(-50%);
 }
 
+.nav-progress {
+  position: absolute;
+  right: 28px;
+  bottom: -1px;
+  left: 28px;
+  height: 2px;
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.nav-progress span {
+  display: block;
+  height: 100%;
+  background: var(--orange);
+  transition: width 80ms linear;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;

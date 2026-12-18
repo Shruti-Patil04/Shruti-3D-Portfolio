@@ -8,6 +8,7 @@ const sectionIds = navItems.map((item) => item.id)
 export default function Navbar() {
   const active = useActiveSection(sectionIds)
   const [open, setOpen] = useState(false)
+  const [progress, setProgress] = useState(0)
 
   useEffect(() => {
     if (!open) return undefined
@@ -19,6 +20,20 @@ export default function Navbar() {
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
   }, [open])
+
+  useEffect(() => {
+    const updateProgress = () => {
+      const height = document.documentElement.scrollHeight - window.innerHeight
+      setProgress(height > 0 ? Math.min(100, (window.scrollY / height) * 100) : 0)
+    }
+    updateProgress()
+    window.addEventListener('scroll', updateProgress, { passive: true })
+    window.addEventListener('resize', updateProgress)
+    return () => {
+      window.removeEventListener('scroll', updateProgress)
+      window.removeEventListener('resize', updateProgress)
+    }
+  }, [])
 
   return (
     <header className="nav-bar">
@@ -49,6 +64,7 @@ export default function Navbar() {
           </a>
         ))}
       </nav>
+      <div className="nav-progress" aria-hidden="true"><span style={{ width: `${progress}%` }} /></div>
     </header>
   )
 }

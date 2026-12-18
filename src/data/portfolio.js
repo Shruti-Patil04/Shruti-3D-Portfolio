@@ -6,6 +6,8 @@ export const profile = {
   email: 'shrutipatil6599@gmail.com',
   linkedin: 'https://www.linkedin.com/in/shruti-patil1204/',
   github: 'https://github.com/Shruti-Patil04',
+  repositories: 'https://github.com/Shruti-Patil04?tab=repositories',
+  portfolioRepository: 'https://github.com/Shruti-Patil04/Shruti-3D-Portfolio',
   resume: '/resume.pdf',
   resumeName: 'Shruti_Patil_Resume.pdf',
   tagline:
@@ -86,9 +88,11 @@ export const projects = [
     category: 'Java Full Stack Development',
     projectType: 'Internship Project',
     period: 'January 2026 – April 2026',
+    cardDescription: 'A centralized employee and payroll management application with role-based authentication, department management, salary processing, and leave approval workflows.',
+    cardStack: ['Java', 'Spring Boot', 'React.js', 'MySQL'],
     summary:
       'Developed a full-stack employee management application using React.js, Spring Boot, and MySQL to manage employee information and organizational operations.',
-    stack: ['React.js', 'Spring Boot', 'MySQL', 'Hibernate', 'JPA', 'JWT', 'Postman'],
+    stack: ['Java', 'React.js', 'Spring Boot', 'MySQL', 'Hibernate', 'JPA', 'JWT', 'Postman'],
     features: [
       'Employee management',
       'Department management',
@@ -104,7 +108,18 @@ export const projects = [
     solution: 'A centralized authenticated web platform that digitizes employee records, payroll processing, departmental operations, and leave management.',
     modules: ['Authentication', 'Admin Dashboard', 'Employee Management', 'Department Management', 'Job Roles', 'Payroll', 'Leave Management', 'Employee Dashboard'],
     architecture: 'React.js + Bootstrap → RESTful APIs → Spring Boot, Spring Security and JWT → Hibernate/JPA → MySQL',
-    github: null,
+    sourceLinks: [
+      {
+        label: 'Frontend',
+        url: 'https://github.com/Shruti-Patil04/Employee-Payroll-Management-System-Frontend',
+        icon: 'github',
+      },
+      {
+        label: 'Backend',
+        url: 'https://github.com/Shruti-Patil04/Employee-Payroll-Management-System-Backend',
+        icon: 'github',
+      },
+    ],
     live: null,
     illustration: 'dashboard',
   },
@@ -113,6 +128,8 @@ export const projects = [
     category: 'Full Stack Web Development',
     projectType: 'Full Stack Project',
     period: 'January 2025 – June 2025',
+    cardDescription: 'A rental property listing platform with interactive maps, user authentication, property management, reviews, ratings, and cloud image storage.',
+    cardStack: ['Node.js', 'Express.js', 'MongoDB', 'MapBox'],
     summary:
       'Developed a full-stack web application for rental property listing and browsing.',
     stack: ['Node.js', 'Express.js', 'MongoDB', 'MapBox API', 'HTML', 'CSS', 'JavaScript'],
@@ -130,15 +147,23 @@ export const projects = [
     solution: 'A property discovery platform integrating listings, authentication, MapBox location services, reviews, and cloud-hosted data.',
     modules: ['Authentication', 'Property Listings', 'Image Uploads', 'Interactive Maps', 'Reviews and Ratings', 'Owner Authorization', 'Input Validation'],
     architecture: 'EJS/HTML/CSS/JavaScript → Express routes → Controllers/Middleware → Mongoose → MongoDB Atlas',
-    github: 'https://github.com/Shruti-Patil04/wanderlust',
+    sourceLinks: [
+      {
+        label: 'Source Code',
+        url: 'https://github.com/Shruti-Patil04/wanderlust',
+        icon: 'github',
+      },
+    ],
     live: null,
     illustration: 'travel',
   },
   {
-    title: 'Multi-Disease Detection Web Application',
-    category: 'Artificial Intelligence, Machine Learning and Web Development',
+    title: 'Multi-Disease Detection – HealthCure AI',
+    category: 'AI and Machine Learning',
     projectType: 'Major Academic Team Project',
     period: 'August 2025 – January 2026',
+    cardDescription: 'An academic team project integrating seven disease prediction modules using CNN and Random Forest models, with an AI chatbot, prediction history, and PDF reporting.',
+    cardStack: ['Python', 'Flask', 'TensorFlow', 'Scikit-learn'],
     summary:
       'Developed a web-based disease detection application using Python, Flask, and machine learning.',
     stack: ['Python', 'Flask', 'TensorFlow', 'Scikit-learn', 'SQLite'],
@@ -155,7 +180,13 @@ export const projects = [
     solution: 'A centralized Flask application combining CNN image predictions and Random Forest clinical-data predictions.',
     modules: ['Authentication', 'Seven Prediction Modules', 'Image Processing', 'Clinical Data Processing', 'Prediction History', 'PDF Reports', 'AI Chatbot'],
     architecture: 'Flask dashboard → Image/CNN path or clinical-data/Random Forest path → prediction result → SQLite → history/PDF',
-    github: null,
+    sourceLinks: [
+      {
+        label: 'Source Code',
+        url: 'https://github.com/Shruti-Patil04/Multi_Disease_Detection',
+        icon: 'github',
+      },
+    ],
     live: null,
     illustration: 'healthcare',
   },
