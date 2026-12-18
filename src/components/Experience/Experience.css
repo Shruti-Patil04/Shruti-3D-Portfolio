@@ -1,0 +1,96 @@
+.timeline {
+  display: grid;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 20px;
+}
+
+.timeline-period {
+  margin: 22px 0 0;
+  color: var(--orange-2);
+  font-weight: 800;
+}
+
+.timeline-card {
+  position: relative;
+  padding: 24px 26px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--orange);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.03);
+  transition: .25s ease;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .22);
+}
+
+.timeline-card::before {
+  content: '';
+  position: absolute;
+  inset: -1px auto -1px -3px;
+  width: 3px;
+  background: linear-gradient(var(--orange-2), var(--orange), transparent);
+  box-shadow: 0 0 18px var(--orange);
+}
+
+.timeline-card:hover {
+  transform: translateX(6px);
+  border-color: rgba(255, 106, 0, .42);
+}
+
+.timeline-card h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 1.7rem;
+  letter-spacing: -0.04em;
+}
+
+.timeline-place {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.timeline-card ul {
+  margin: 16px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.timeline-card li + li {
+  margin-top: 8px;
+}
+
+.tech-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 16px;
+}
+
+.tech-badges span {
+  padding: 6px 10px;
+  border: 1px solid rgba(255, 106, 0, .24);
+  border-radius: 999px;
+  background: rgba(255, 106, 0, .08);
+  color: var(--orange-2);
+  font-size: .78rem;
+  font-weight: 800;
+}
+
+@media (max-width: 720px) {
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .timeline-period {
+    margin: 0;
+  }
+}

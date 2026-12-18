@@ -1,0 +1,210 @@
+:root {
+  --bg: #050505;
+  --bg-soft: #111111;
+  --orange: #FF6B00;
+  --orange-2: #FF9D42;
+  --ink: #FFFFFF;
+  --muted: #B0B0B0;
+  --line: rgba(255, 255, 255, 0.1);
+  --glass: rgba(14, 14, 16, 0.62);
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  --radius: 22px;
+  --max: 1120px;
+  --font: 'Manrope', 'Segoe UI', sans-serif;
+  --display: 'Syne', 'Segoe UI', sans-serif;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 104px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font);
+  color: var(--ink);
+  background:
+    radial-gradient(820px 480px at 88% -8%, rgba(255, 106, 0, 0.22), transparent 58%),
+    radial-gradient(640px 420px at -12% 18%, rgba(255, 106, 0, 0.08), transparent 52%),
+    var(--bg);
+}
+
+body::before {
+  content: '';
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(circle at 50% 20%, black, transparent 78%);
+  z-index: -1;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(255, 106, 0, 0.35);
+  color: white;
+}
+
+:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -48px;
+  z-index: 40;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: var(--orange);
+  color: #1a0d04;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+.wrap {
+  width: min(var(--max), calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.section {
+  padding: 88px 0;
+}
+
+.section-heading {
+  max-width: 680px;
+  margin-bottom: 36px;
+}
+
+.kicker {
+  margin: 0 0 10px;
+  color: var(--orange-2);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.section-heading h2,
+.hero-copy h1 {
+  margin: 0;
+  font-family: var(--display);
+  letter-spacing: -0.045em;
+  line-height: 0.95;
+}
+
+.section-heading h2 {
+  font-size: clamp(2.2rem, 4vw, 3.6rem);
+}
+
+.section-lead {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: linear-gradient(180deg, #ff9340, #ff6a00);
+  color: #1a0d04;
+  box-shadow: 0 10px 30px rgba(255, 106, 0, 0.28);
+}
+
+.btn-ghost {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: var(--line);
+}
+
+.btn-small {
+  min-height: 40px;
+  padding: 0 14px;
+  font-size: 0.92rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Portfolio-wide responsive and motion safeguards */
+:root {
+  --bg: #050505;
+  --bg-soft: #111111;
+  --orange: #FF6B00;
+  --orange-2: #FF9D42;
+  --ink: #FFFFFF;
+  --muted: #B0B0B0;
+}
+
+.section-heading h2 { text-wrap: balance; }
+.section, .nav-bar, .project-card, .skill-card, .timeline-card, .edu-card, .cert-card { backface-visibility: hidden; }
+
+@media (max-width: 520px) {
+  .hero-stage { height: 330px; min-height: 330px; }
+  .contact-panel { min-height: 520px; }
+  .contact-links li { grid-template-columns: 68px 1fr; }
+  .contact-links a { overflow-wrap: anywhere; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

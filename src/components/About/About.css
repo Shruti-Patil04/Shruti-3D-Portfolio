@@ -1,0 +1,112 @@
+.about-grid {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.monogram {
+  display: grid;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgba(255, 106, 0, 0.4);
+  border-radius: 32px;
+  background:
+    radial-gradient(circle at 30% 18%, rgba(255, 154, 69, 0.45), transparent 42%),
+    linear-gradient(165deg, #1c1c22, #0c0c0e 70%);
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+
+.monogram-ring {
+  position: absolute;
+  width: 62%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(255, 157, 66, 0.5);
+  border-radius: 50%;
+  animation: orbit-ring 12s linear infinite;
+}
+
+.monogram-ring::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  top: -5px;
+  left: 50%;
+  border-radius: 50%;
+  background: var(--orange);
+  box-shadow: 0 0 18px var(--orange);
+}
+
+.monogram span {
+  font-family: var(--display);
+  font-size: clamp(4rem, 6vw, 5.4rem);
+  letter-spacing: -0.06em;
+}
+
+.about-copy {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 1.06rem;
+  line-height: 1.75;
+}
+
+.about-meta {
+  margin: 8px 0 0;
+  font-weight: 800;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.about-stats article {
+  display: grid;
+  gap: 4px;
+  min-height: 92px;
+  align-content: center;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.035);
+  text-align: center;
+}
+
+.about-stats strong {
+  color: var(--orange-2);
+  font-family: var(--display);
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+}
+
+.about-stats span {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+@keyframes orbit-ring {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 800px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .monogram {
+    width: min(220px, 70%);
+  }
+}
+
+@media (max-width: 720px) {
+  .about-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
