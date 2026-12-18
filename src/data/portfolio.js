@@ -4,17 +4,17 @@ export const profile = {
   qualification: 'Computer Science and Engineering Graduate',
   location: 'Bengaluru, Karnataka, India',
   email: 'shrutipatil6599@gmail.com',
-  phone: '+91 7338181317',
   linkedin: 'https://www.linkedin.com/in/shruti-patil1204/',
   github: 'https://github.com/Shruti-Patil04',
   resume: '/resume.pdf',
   resumeName: 'Shruti_Patil_Resume.pdf',
   tagline:
-    'Computer Science graduate skilled in Java, Spring Boot, React.js, and MySQL, with hands-on full-stack development experience.',
+    'Building reliable, responsive, and user-friendly software solutions using modern web technologies.',
   about: [
-    'Computer Science graduate skilled in Java, Spring Boot, React.js, and MySQL, with hands-on full-stack development experience. Passionate about building applications and delivering effective software solutions.',
-    'I have practical experience in developing full-stack web applications, designing RESTful APIs, database integration, and building responsive user interfaces. Through my internship and academic projects, I have gained experience in frontend and backend development, authentication, and database management.',
-    'I am looking for opportunities to apply my technical skills, contribute to software development projects, and grow as a Java Full Stack Developer.',
+    'I am a Computer Science and Engineering graduate with hands-on experience in Java Full Stack Development, backend development, RESTful APIs, database integration, and responsive web application development.',
+    'During my internship at Palle Technologies, I worked on an Employee Management System using React.js, Spring Boot, and MySQL, gaining practical experience in authentication, business logic, API development, and database management.',
+    'My projects also include Wanderlust, a full-stack rental property listing platform, and Multi-Disease Detection, a collaborative academic project integrating machine learning and web development.',
+    'I am interested in building reliable software solutions, improving my technical skills, and contributing to meaningful software development projects.',
   ],
 }
 
@@ -83,6 +83,8 @@ export const experience = [
 export const projects = [
   {
     title: 'Employee Management System',
+    category: 'Java Full Stack Development',
+    projectType: 'Internship Project',
     period: 'January 2026 – April 2026',
     summary:
       'Developed a full-stack employee management application using React.js, Spring Boot, and MySQL to manage employee information and organizational operations.',
@@ -97,10 +99,19 @@ export const projects = [
       'Role-based access control',
       'Database integration using Hibernate and JPA',
     ],
+    overview: 'A centralized full-stack platform for employee records, departments, job roles, payroll processing, leave requests, and employee profiles.',
+    problem: 'Traditional employee management using spreadsheets and paperwork is time-consuming and prone to duplication and salary calculation errors.',
+    solution: 'A centralized authenticated web platform that digitizes employee records, payroll processing, departmental operations, and leave management.',
+    modules: ['Authentication', 'Admin Dashboard', 'Employee Management', 'Department Management', 'Job Roles', 'Payroll', 'Leave Management', 'Employee Dashboard'],
+    architecture: 'React.js + Bootstrap → RESTful APIs → Spring Boot, Spring Security and JWT → Hibernate/JPA → MySQL',
+    github: null,
+    live: null,
     illustration: 'dashboard',
   },
   {
     title: 'Wanderlust',
+    category: 'Full Stack Web Development',
+    projectType: 'Full Stack Project',
     period: 'January 2025 – June 2025',
     summary:
       'Developed a full-stack web application for rental property listing and browsing.',
@@ -114,12 +125,20 @@ export const projects = [
       'MVC architecture',
       'Deployment using Render and MongoDB Atlas',
     ],
+    overview: 'A rental property listing platform where users can browse, list, review, and rate properties, with interactive maps and cloud image storage.',
+    problem: 'Users need a centralized platform to discover rental properties, understand locations, and share reviews and ratings.',
+    solution: 'A property discovery platform integrating listings, authentication, MapBox location services, reviews, and cloud-hosted data.',
+    modules: ['Authentication', 'Property Listings', 'Image Uploads', 'Interactive Maps', 'Reviews and Ratings', 'Owner Authorization', 'Input Validation'],
+    architecture: 'EJS/HTML/CSS/JavaScript → Express routes → Controllers/Middleware → Mongoose → MongoDB Atlas',
+    github: 'https://github.com/Shruti-Patil04/wanderlust',
+    live: null,
     illustration: 'travel',
   },
   {
     title: 'Multi-Disease Detection Web Application',
+    category: 'Artificial Intelligence, Machine Learning and Web Development',
+    projectType: 'Major Academic Team Project',
     period: 'August 2025 – January 2026',
-    projectType: 'Academic Project',
     summary:
       'Developed a web-based disease detection application using Python, Flask, and machine learning.',
     stack: ['Python', 'Flask', 'TensorFlow', 'Scikit-learn', 'SQLite'],
@@ -131,6 +150,13 @@ export const projects = [
       'SQLite database',
       'Responsive user interface',
     ],
+    overview: 'An AI-powered web application integrating machine learning and deep learning models to predict seven diseases using medical images and structured clinical data.',
+    problem: 'Many disease prediction applications focus on a single disease or one type of medical data.',
+    solution: 'A centralized Flask application combining CNN image predictions and Random Forest clinical-data predictions.',
+    modules: ['Authentication', 'Seven Prediction Modules', 'Image Processing', 'Clinical Data Processing', 'Prediction History', 'PDF Reports', 'AI Chatbot'],
+    architecture: 'Flask dashboard → Image/CNN path or clinical-data/Random Forest path → prediction result → SQLite → history/PDF',
+    github: null,
+    live: null,
     illustration: 'healthcare',
   },
 ]

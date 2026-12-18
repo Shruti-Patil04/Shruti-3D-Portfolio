@@ -110,8 +110,9 @@ export default function Hero() {
           <p className="hero-typing"><span>{typedTitle}</span><b aria-hidden="true">|</b></p>
           <p className="lede">{profile.tagline}</p>
           <div className="hero-actions">
-            <a className="btn btn-primary" href="#projects">View Projects</a>
+            <a className="btn btn-primary" href="#projects">Explore My Projects</a>
             <a className="btn btn-ghost" href={profile.resume} download={profile.resumeName}>Download Resume</a>
+            <a className="btn btn-ghost" href={profile.github} target="_blank" rel="noreferrer">View GitHub</a>
             <a className="btn btn-ghost" href="#contact">Contact Me</a>
           </div>
           <div className="social-row" aria-label="Social links">

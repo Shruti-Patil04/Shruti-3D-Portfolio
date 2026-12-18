@@ -31,6 +31,7 @@ export default function Experience() {
                     <li key={point}>{point}</li>
                   ))}
                 </ul>
+                <a className="btn btn-ghost btn-small" href="#projects">Featured Internship Project</a>
               </div>
             </li>
           ))}

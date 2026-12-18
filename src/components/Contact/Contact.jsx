@@ -52,10 +52,6 @@ export default function Contact() {
                 <a href={`mailto:${profile.email}`}>{profile.email}</a>
               </li>
               <li>
-                <span>Phone</span>
-                <a href={`tel:${profile.phone.replace(/[^+\d]/g, '')}`}>{profile.phone}</a>
-              </li>
-              <li>
                 <span>Location</span>
                 <p>{profile.location}</p>
               </li>

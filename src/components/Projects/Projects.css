@@ -228,14 +228,137 @@
   align-self: flex-start;
 }
 
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.project-actions .btn {
+  margin-top: 0;
+}
+
+.project-modal-backdrop {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(5, 5, 7, .82);
+  backdrop-filter: blur(12px);
+}
+
+.project-modal {
+  position: relative;
+  width: min(980px, 100%);
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: 38px;
+  border: 1px solid rgba(255, 157, 66, .28);
+  border-radius: 24px;
+  background: #111115;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, .65);
+}
+
+.project-modal h2 {
+  margin: 8px 0 4px;
+  font-family: var(--display);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.project-modal-period {
+  color: var(--orange-2) !important;
+  font-weight: 800;
+}
+
+.modal-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: #17171b;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.modal-section-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.modal-section-grid article {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .025);
+}
+
+.modal-tags {
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 22px;
+  padding: 0;
+  list-style: none;
+}
+
+.modal-tags li {
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 157, 66, .22);
+  border-radius: 999px;
+  background: rgba(255, 106, 0, .08);
+  font-size: .78rem;
+  font-weight: 800;
+}
+
+.modal-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.project-disclaimer {
+  padding: 14px;
+  border-left: 3px solid var(--orange);
+  color: var(--muted);
+  background: rgba(255, 106, 0, .07);
+}
+
+.modal-actions {
+  margin-top: 24px;
+}
+
 @media (max-width: 980px) {
   .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-section-grid {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 720px) {
   .project-features {
+    grid-template-columns: 1fr;
+  }
+
+  .project-modal-backdrop {
+    padding: 12px;
+  }
+
+  .project-modal {
+    padding: 28px 18px;
+  }
+
+  .modal-features {
     grid-template-columns: 1fr;
   }
 }
